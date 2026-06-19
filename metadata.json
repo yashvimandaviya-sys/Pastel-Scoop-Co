@@ -1,0 +1,6 @@
+{
+  "name": "Scoopia Naturals",
+  "description": "Premium informational storefront for Scoopia Naturals - handmade natural fruit ice cream crafted with love, featuring a dynamic interactive flavor journey, seasonal specials, and a dreamy pastel aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
