@@ -48,7 +48,7 @@ export default function WhyChooseUs() {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-xs font-bold tracking-widest text-[#A24D6F] uppercase font-sans flex items-center justify-center gap-1.5 mb-2">
             <Heart className="w-3.5 h-3.5 text-[#A24D6F] animate-pulse" />
-            The Scoopia Promise
+            The Pastel Scoop Co Promise
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#6D4C41] tracking-tight">
             Why People Fall Deeply In Love

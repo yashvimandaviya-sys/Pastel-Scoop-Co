@@ -16,7 +16,6 @@ import FlavorJourney from './components/FlavorJourney';
 import IngredientsSection from './components/IngredientsSection';
 import SeasonalSpecials from './components/SeasonalSpecials';
 import WhyChooseUs from './components/WhyChooseUs';
-import GallerySection from './components/GallerySection';
 import VisitSection from './components/VisitSection';
 import Footer from './components/Footer';
 
@@ -52,11 +51,8 @@ export default function App() {
       {/* Limited-run carousel for Seasonal specials */}
       <SeasonalSpecials />
 
-      {/* Grid profiling why guests fall in love with Scoopia */}
+      {/* Grid profiling why guests fall in love with Pastel Scoop Co */}
       <WhyChooseUs />
-
-      {/* Pinterest masonry gallery with zoom zoom feedback */}
-      <GallerySection />
 
       {/* Store finders, operating schedules & vector local map */}
       <VisitSection />

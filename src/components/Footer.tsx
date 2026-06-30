@@ -48,13 +48,13 @@ export default function Footer() {
                 🍦
               </div>
               <span className="font-serif text-2xl font-bold tracking-tight text-white cursor-pointer hover:opacity-90 transition-opacity">
-                Scoopia<span className="text-[#FFD6E7] font-serif">Naturals</span>
+                Pastel<span className="text-[#FFD6E7] font-serif"> Scoop Co</span>
               </span>
             </div>
 
             <p className="font-sans text-sm text-[#FFF8E8]/80 leading-relaxed max-w-sm">
               "Scooped From Nature, Crafted With Love"<br />
-              At Scoopia Naturals, every scoop begins with real fruits, fresh dairy, and a passion for creating flavors that feel like childhood memories.
+              At Pastel Scoop Co, every scoop begins with real fruits, fresh dairy, and a passion for creating flavors that feel like childhood memories.
             </p>
 
             {/* Quick stats / hours */}
@@ -104,7 +104,7 @@ export default function Footer() {
 
             {subscribed && (
               <p className="text-xs font-semibold text-[#DDF5E1] flex items-center gap-1.5 animate-pulse">
-                <span>✦</span> Yay! Welcome to the Scoopia Family Circle. Check your inbox soon.
+                <span>✦</span> Yay! Welcome to the Pastel Scoop Co Family Circle. Check your inbox soon.
               </p>
             )}
           </div>
@@ -164,7 +164,7 @@ export default function Footer() {
             </div>
 
             <p className="text-xs text-[#FFF8E8]/70 leading-relaxed font-sans">
-              Tag <span className="font-bold text-white">#ScoopiaNaturals</span> to get featured on our store’s live digital blackboard.
+              Tag <span className="font-bold text-white">#PastelScoopCo</span> to get featured on our store’s live digital blackboard.
             </p>
           </div>
 
@@ -172,7 +172,7 @@ export default function Footer() {
 
         {/* Bottom Segment: Copyright & SEO links */}
         <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#FFF8E8]/65 font-mono">
-          <p>© 2026 Scoopia Naturals private ltd. Crafted with ultimate love & pure ingredients.</p>
+          <p>© 2026 Pastel Scoop Co private ltd. Crafted with ultimate love & pure ingredients.</p>
           
           <div className="flex gap-4">
             <span className="hover:text-white transition-colors cursor-pointer" onClick={() => handleScrollToSection('about')}>History</span>

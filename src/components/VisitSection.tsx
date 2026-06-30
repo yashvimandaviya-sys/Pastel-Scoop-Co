@@ -18,7 +18,7 @@ export default function VisitSection() {
   };
 
   const hotspots = [
-    { id: 'flagship', label: 'Scoopia Flagship House', x: 50, y: 55, color: '#A24D6F', text: 'Our main parlor. Churning cauldron on live display.' },
+    { id: 'flagship', label: 'Pastel Scoop Co Flagship House', x: 50, y: 55, color: '#A24D6F', text: 'Our main parlor. Churning cauldron on live display.' },
     { id: 'farm', label: 'Orchard Sourcing Hub', x: 20, y: 30, color: '#2E5A36', text: 'Where fruit baskets are brought from local orchards.' },
     { id: 'kitchen', label: 'The Secret Craft Lab', x: 80, y: 25, color: '#6D4C41', text: 'Where our chef cooks standard gulkand & roasted nuts.' }
   ];
@@ -60,7 +60,7 @@ export default function VisitSection() {
                 </div>
                 <div>
                   <h3 className="font-serif font-bold text-[#6D4C41] text-base sm:text-lg">
-                    The Scoopia Mansion
+                    The Pastel Scoop Mansion
                   </h3>
                   <p className="text-sm text-[#6D4C41]/85 mt-1 leading-relaxed font-sans">
                     Ground Floor, pastel villa, Boulevard Orchard Ave,<br />

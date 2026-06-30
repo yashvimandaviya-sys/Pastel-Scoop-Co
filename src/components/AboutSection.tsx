@@ -52,7 +52,7 @@ export default function AboutSection() {
               <div className="aspect-[4/3] rounded-2xl overflow-hidden relative">
                 <img
                   src={IMAGES.parlorInterior}
-                  alt="Cozy interior of Scoopia Naturals flagship ice cream parlor"
+                  alt="Cozy interior of Pastel Scoop Co flagship ice cream parlor"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   referrerPolicy="no-referrer"
                 />
@@ -87,7 +87,7 @@ export default function AboutSection() {
               </h2>
               <div className="space-y-4 text-base text-[#6D4C41]/85 font-sans leading-relaxed">
                 <p>
-                  At Scoopia Naturals, every scoop begins with farm fresh cream, thick dairy milk, and organic fruit pulps extracted by hand. We believe ice cream isn’t just dessert — it is a sweet, frozen trip down memory lane.
+                  At Pastel Scoop Co, every scoop begins with farm fresh cream, thick dairy milk, and organic fruit pulps extracted by hand. We believe ice cream isn’t just dessert — it is a sweet, frozen trip down memory lane.
                 </p>
                 <p>
                   We are deeply committed to avoiding pre-mix powders, vegetable oil fats, or artificial food flavors. Every bite is simple, honest, and absolutely real.

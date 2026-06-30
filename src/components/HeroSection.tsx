@@ -165,7 +165,7 @@ export default function HeroSection() {
             <div className="w-full h-full rounded-full p-4 bg-gradient-to-tr from-[#FFD6E7]/35 via-white/20 to-white/45 backdrop-blur-md shadow-2xl flex items-center justify-center overflow-hidden border-4 border-white select-none relative">
               <motion.img
                 src={IMAGES.heroScoop}
-                alt="3D floating gourmet strawberry-coconut ice cream scoop by Scoopia Naturals"
+                alt="3D floating gourmet strawberry-coconut ice cream scoop by Pastel Scoop Co"
                 className="w-full h-full object-cover rounded-full pointer-events-none filter saturate-[1.1] hover:scale-110 transition-transform duration-700"
                 referrerPolicy="no-referrer"
                 animate={{

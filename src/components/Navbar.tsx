@@ -19,7 +19,6 @@ export default function Navbar() {
     { name: 'Flavors', targetId: 'flavors' },
     { name: 'Ingredients', targetId: 'ingredients' },
     { name: 'Seasonal Specials', targetId: 'seasonal' },
-    { name: 'Gallery', targetId: 'gallery' },
     { name: 'Visit Us', targetId: 'visit' }
   ];
 
@@ -51,7 +50,7 @@ export default function Navbar() {
             </div>
             <div>
               <span className="font-serif text-2xl font-bold tracking-tight text-[#6D4C41]">
-                Scoopia<span className="italic font-normal text-[#A24D6F]">Naturals</span>
+                Pastel<span className="italic font-normal text-[#A24D6F]"> Scoop Co</span>
               </span>
               <p className="hidden xs:block text-[9px] tracking-[0.2em] text-[#6D4C41]/80 uppercase font-sans font-semibold mt-0.5">
                 "Scooped with Love"

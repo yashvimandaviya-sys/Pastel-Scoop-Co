@@ -154,7 +154,7 @@ export const STORY_STEPS: StoryStep[] = [
     ]
   },
   {
-    title: 'Your Scoopia Cup is Ready!',
+    title: 'Your Pastel Scoop Cup is Ready!',
     description: 'Cold-stamped, perfectly balanced, honest ice cream scoops ready to take you back to sweet childhood summer memories.',
     visualState: 'scoop_ready',
     illustratedElements: [
